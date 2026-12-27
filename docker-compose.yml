@@ -1,0 +1,47 @@
+services:
+  mock-llm:
+    image: agent-loop-guard:local
+    build: .
+    command: ["uvicorn", "demo.mock_llm_server:app", "--host", "0.0.0.0", "--port", "8001"]
+    expose:
+      - "8001"
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health', timeout=3)",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+    restart: unless-stopped
+
+  loopguard:
+    image: agent-loop-guard:local
+    ports:
+      - "8787:8787"
+    depends_on:
+      mock-llm:
+        condition: service_healthy
+    command:
+      [
+        "loopguard",
+        "proxy",
+        "--host",
+        "0.0.0.0",
+        "--port",
+        "8787",
+        "--target",
+        "http://mock-llm:8001",
+        "--db",
+        "/app/data/loopguard.db",
+      ]
+    volumes:
+      - loopguard_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  loopguard_data:

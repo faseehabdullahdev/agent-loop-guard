@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-label="LoopGuard intercepting a runaway agent tool loop at call 3">
+  <defs>
+    <linearGradient id="bg-glow" x1="0" y1="0" x2="920" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="50%" stop-color="#0A0F1A"/>
+      <stop offset="100%" stop-color="#09101D"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1AEBFF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#2B7FFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#1AEBFF" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="trip-bg" x1="0" y1="0" x2="856" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="cyan-badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1AEBFF"/>
+      <stop offset="100%" stop-color="#2B7FFF"/>
+    </linearGradient>
+    <linearGradient id="saved-glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer window -->
+  <rect x="2" y="2" width="916" height="426" rx="16" fill="url(#bg-glow)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="2" y="2" width="916" height="2.5" rx="1.25" fill="url(#accent-line)"/>
+
+  <!-- Title bar -->
+  <rect x="2" y="4" width="916" height="44" rx="14" fill="#0F172A"/>
+  <rect x="2" y="34" width="916" height="14" fill="#0F172A"/>
+  <line x1="2" y1="48" x2="918" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Traffic lights -->
+  <circle cx="28" cy="26" r="6" fill="#FF5F56"/>
+  <circle cx="48" cy="26" r="6" fill="#FFBD2E"/>
+  <circle cx="68" cy="26" r="6" fill="#27C93F"/>
+
+  <!-- Window title -->
+  <text x="460" y="31" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500">loopguard proxy  —  http://127.0.0.1:8787  (session: sim-runaway-agent)</text>
+
+  <!-- Status pill -->
+  <rect x="772" y="14" width="124" height="24" rx="12" fill="#EF4444" fill-opacity="0.18" stroke="#EF4444" stroke-opacity="0.6" stroke-width="1"/>
+  <circle cx="788" cy="26" r="4" fill="#F87171"/>
+  <text x="800" y="30" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">BREAKER OPEN</text>
+
+  <!-- Terminal command line -->
+  <text x="32" y="80" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">$ loopguard simulate</text>
+  <text x="640" y="80" fill="#1AEBFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">model: gpt-4o  ·  repeat_threshold: 3</text>
+
+  <!-- Divider -->
+  <line x1="32" y1="94" x2="888" y2="94" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Call row 1 -->
+  <rect x="32" y="110" width="856" height="44" rx="8" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+  <rect x="46" y="122" width="44" height="20" rx="5" fill="#1E293B"/>
+  <text x="68" y="136" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">#1</text>
+  <text x="106" y="136" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">fetch_invoice</text>
+  <text x="224" y="136" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">({"invoice_id": "INV-4092", "retry": true})</text>
+  <text x="720" y="136" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">$0.08</text>
+  <rect x="782" y="121" width="90" height="22" rx="11" fill="#10B981" fill-opacity="0.15" stroke="#10B981" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="827" y="136" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">ALLOWED</text>
+
+  <!-- Call row 2 -->
+  <rect x="32" y="162" width="856" height="44" rx="8" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+  <rect x="46" y="174" width="44" height="20" rx="5" fill="#1E293B"/>
+  <text x="68" y="188" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">#2</text>
+  <text x="106" y="188" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">fetch_invoice</text>
+  <text x="224" y="188" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">({"invoice_id": "INV-4092", "retry": true})</text>
+  <text x="720" y="188" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">$0.08</text>
+  <rect x="782" y="173" width="90" height="22" rx="11" fill="#F59E0B" fill-opacity="0.15" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="827" y="188" text-anchor="middle" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">WARN 2/3</text>
+
+  <!-- Call row 3 — TRIPPED -->
+  <rect x="32" y="214" width="856" height="50" rx="8" fill="url(#trip-bg)" stroke="#EF4444" stroke-opacity="0.7" stroke-width="1.5"/>
+  <rect x="46" y="228" width="44" height="22" rx="5" fill="#EF4444" fill-opacity="0.25" stroke="#EF4444" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="68" y="243" text-anchor="middle" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">#3</text>
+  <text x="106" y="243" fill="#FEE2E8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">fetch_invoice</text>
+  <text x="224" y="243" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">CIRCUIT_OPEN: EXACT_REPEAT</text>
+  <text x="720" y="243" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">$0.02</text>
+  <rect x="766" y="227" width="106" height="24" rx="12" fill="#EF4444" fill-opacity="0.28" stroke="#F87171" stroke-width="1"/>
+  <text x="819" y="243" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">INTERCEPTED</text>
+
+  <!-- Suppressed calls note -->
+  <text x="32" y="286" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">↳ calls #4 – #15 short-circuited locally before upstream API call  ·  overhead: 0.02 ms/call</text>
+
+  <!-- Metric Card 1 -->
+  <rect x="32" y="308" width="272" height="94" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="52" y="336" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="500">INTERCEPTED AT</text>
+  <text x="52" y="372" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="700">Call #3</text>
+  <text x="52" y="391" fill="#1AEBFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">CIRCUIT_OPEN: EXACT_REPEAT</text>
+
+  <!-- Metric Card 2 -->
+  <rect x="324" y="308" width="272" height="94" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="344" y="336" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="500">RUNAWAY LOOP STOPPED</text>
+  <text x="344" y="372" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="700">12 calls blocked</text>
+  <text x="344" y="391" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">15 planned → 3 reached engine</text>
+
+  <!-- Metric Card 3 -->
+  <rect x="616" y="308" width="272" height="94" rx="12" fill="url(#saved-glow)" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="636" y="336" fill="#6EE7B7" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12.5" font-weight="600">ESTIMATED SAVINGS</text>
+  <text x="636" y="372" fill="#34D399" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="700">$1.02 saved</text>
+  <text x="636" y="391" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">$1.20 → $0.18  (85.0% reduction)</text>
+</svg>

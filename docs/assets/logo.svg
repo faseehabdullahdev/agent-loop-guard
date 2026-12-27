@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="agent-loop-guard logo">
+  <defs>
+    <linearGradient id="lg-grad" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1AEBFF"/>
+      <stop offset="100%" stop-color="#2B7FFF"/>
+    </linearGradient>
+    <linearGradient id="lg-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="lg-border" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1AEBFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2B7FFF" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded dark badge -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#lg-bg)" stroke="url(#lg-border)" stroke-width="2"/>
+
+  <!-- Subtle outer geometric shield ring (broken loop arc) -->
+  <path d="M 64 24 A 40 40 0 1 1 25.4 74.3" fill="none" stroke="url(#lg-grad)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 27.6 47.4 A 40 40 0 0 1 48 27.3" fill="none" stroke="#1AEBFF" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 7"/>
+
+  <!-- Circuit breaker bus lines -->
+  <line x1="22" y1="64" x2="43" y2="64" stroke="url(#lg-grad)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="85" y1="64" x2="106" y2="64" stroke="url(#lg-grad)" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Open breaker switch lever (tripped upward) -->
+  <line x1="46" y1="61" x2="77" y2="41" stroke="#1AEBFF" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Terminal nodes -->
+  <circle cx="46" cy="64" r="6.5" fill="#0B1120" stroke="#1AEBFF" stroke-width="4"/>
+  <circle cx="82" cy="64" r="6.5" fill="#0B1120" stroke="#2B7FFF" stroke-width="4"/>
+
+  <!-- Open-gap spark slash -->
+  <line x1="64" y1="74" x2="64" y2="85" stroke="#1AEBFF" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="64" cy="92" r="2.6" fill="#2B7FFF"/>
+</svg>
